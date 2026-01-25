@@ -1,3 +1,4 @@
+Git is powerful
 Hello DevOps World
 Learning Git
 
